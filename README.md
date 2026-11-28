@@ -19,6 +19,8 @@ npm run build
 
 这会从 `src/` 和 `assets/` 重新生成 `play.html`。可用 `ESBUILD` 和 `JUMP_ASSETS` 覆盖打包工具或素材路径。
 
-## 使用范围
+## 许可证
 
-这是私有项目，未给项目自有源码及素材授予开源许可证。Three.js 依其原许可分发，见 [`third-party/three-LICENSE.txt`](third-party/three-LICENSE.txt)。请勿转发包含模型的成品页或模型素材。GitHub 上的 HTML 文件是仓库存档，不是公开试玩网页。下载到本地后可直接打开。
+项目自有源码和文档采用 [MIT 许可证](LICENSE)。角色模型、照片贴图和三视图（包括内嵌在 `play.html` 里的副本）不在 MIT 授权范围内，请勿转载或再分发。Three.js 依其原许可分发，见 [`third-party/three-LICENSE.txt`](third-party/three-LICENSE.txt)。
+
+本仓库目前仍为私有；GitHub 上的 HTML 文件是仓库存档，不是公开试玩网页。下载到本地后可直接打开。
