@@ -2,6 +2,8 @@
 
 在线玩：<https://daisingioro.github.io/jump-0593/> （手机浏览器需要支持 WebGL 2）
 
+短链：<https://is.gd/I3aW65>
+
 也可以直接打开仓库里的 `play.html`，不需要启动服务器或联网。游戏内嵌 `jump-0593-v3/player.glb`，不修改原模型。
 
 - 按住游戏画面（桌面可按空格），松手跳向下一台。按得越久跳得越远，1.05 秒蓄满。踩上下一台才计分；还在本台可以再跳，掉进空隙或跳过头则可重来。
@@ -25,4 +27,4 @@ npm run build
 
 项目自有源码和文档采用 [MIT 许可证](LICENSE)。角色模型、照片贴图和三视图（包括内嵌在 `play.html` 里的副本）不在 MIT 授权范围内，请勿转载或再分发。Three.js 依其原许可分发，见 [`third-party/three-LICENSE.txt`](third-party/three-LICENSE.txt)。
 
-本仓库目前仍为私有；GitHub 上的 HTML 文件是仓库存档，不是公开试玩网页。下载到本地后可直接打开。
+本仓库已公开，可直接在 GitHub Pages 上在线游玩；`play.html` 是完整的离线版，下载后双击即可打开。
