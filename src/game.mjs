@@ -66,7 +66,18 @@ function fallback(error){
   failure = error?.message || String(error); pose = 'error';
   button.disabled = forward.disabled = true; $('free').disabled = true; $('reset').disabled = true;
   canvas.hidden = true; $('fallback').src = 'data:image/jpeg;base64,'+$('still').textContent.trim(); $('fallback').hidden = false;
-  text('3D 场景未能加载'); $('mode').textContent = '静态三视图'; $('hint').textContent = '试试用支持 WebGL 2 的浏览器打开。';
+  const gl2 = (() => {try {return !!document.createElement('canvas').getContext('webgl2');} catch {return false;}})();
+  const inApp = /QQ\/|MicroMessenger|Weibo|AlipayClient|DingTalk|BytedanceWebview/i.test(navigator.userAgent);
+  $('mode').textContent = '静态三视图';
+  if (!gl2) {
+    text('这个浏览器不支持 3D');
+    $('hint').textContent = inApp
+      ? '在 QQ / 微信里点右上角「···」→ 在浏览器打开，就能玩了。'
+      : '换用 Chrome、Edge、Safari 等支持 WebGL 2 的浏览器打开。';
+  } else {
+    text('场景没能加载完');
+    $('hint').textContent = '网络可能没传完整，下拉刷新一次；还是不行就多等几秒再试。';
+  }
   console.error(error);
 }
 function labelTexture(num, color){
